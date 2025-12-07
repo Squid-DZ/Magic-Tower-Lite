@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">magic tower lite</string>
+    <string name="title_activity_main">magic tower lite</string>
+    <string name="package_name">com.dz.magictowerlite</string>
+    <string name="custom_url_scheme">com.dz.magictowerlite</string>
+</resources>
