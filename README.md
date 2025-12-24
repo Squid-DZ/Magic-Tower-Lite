@@ -19,16 +19,16 @@
 
 ### 主页面和简介
 
-<img src="D:\JavaWeb Learning\pro\magic-tower-lite\images\主页面.png" alt="主页面" style="zoom: 80%;" /><img src="D:\JavaWeb Learning\pro\magic-tower-lite\images\简介.png" alt="简介" style="zoom: 80%;" />
+<img src=".\images\主页面.png" alt="主页面" style="zoom: 80%;" /><img src=".\images\简介.png" alt="简介" style="zoom: 80%;" />
 
 ### 对话和物品拾取
 
-<img src="D:\JavaWeb Learning\pro\magic-tower-lite\images\对话.png" alt="对话" style="zoom:80%;" /><img src="D:\JavaWeb Learning\pro\magic-tower-lite\images\拾取物品.png" alt="拾取物品" style="zoom:80%;" />
+<img src=".\images\对话.png" alt="对话" style="zoom:80%;" /><img src=".\images\拾取物品.png" alt="拾取物品" style="zoom:80%;" />
 
 ### 战斗
 
-<img src="D:\JavaWeb Learning\pro\magic-tower-lite\images\战斗.png" alt="战斗" style="zoom:80%;" />
+<img src=".\images\战斗.png" alt="战斗" style="zoom:80%;" />
 
 ### 飞行器和怪物图鉴
 
-<img src="D:\JavaWeb Learning\pro\magic-tower-lite\images\飞行器.png" alt="飞行器" style="zoom:80%;" /><img src="D:\JavaWeb Learning\pro\magic-tower-lite\images\怪物图鉴.png" alt="怪物图鉴" style="zoom:80%;" />
+<img src=".\images\飞行器.png" alt="飞行器" style="zoom:80%;" /><img src=".\images\怪物图鉴.png" alt="怪物图鉴" style="zoom:80%;" />
