@@ -45,8 +45,6 @@ import { getImageUrl } from "@/services/utils";
 const windowStore = useWindowStore();
 const beastiaryData = computed(() => windowStore.beastiaryWindow.data);
 
-console.log(windowStore.beastiaryWindow.visiable);
-
 </script>
 
 <style scoped>
